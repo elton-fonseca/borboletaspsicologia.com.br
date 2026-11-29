@@ -1,0 +1,105 @@
+.main {
+    position: absolute;
+    top: 0;
+    z-index: 0;
+    width: 100%;
+}
+
+.carousel {
+    .carousel-caption {
+        bottom: 50%;
+        transform: translateY(50%);
+        left: 09%;
+    }
+
+    .carousel-item {
+        max-height: 90vh;
+        img {
+            object-fit: cover;
+            height: 100%;
+        }
+        .urso {
+            color: $branco;
+        }
+    }
+}
+
+@media(min-width: 993px){
+    .carousel {
+        .carousel-item {
+            .luciane {
+                display: none;
+            }
+        }
+    }
+    
+}
+
+@media(max-width: 992px){
+    .carousel {
+        .carousel-item {
+            height: 100vh;
+        }
+    }
+
+    .carousel {
+        .carousel-item {
+            .luciane {
+                width: 400px;
+            }
+        }
+    }
+
+    .carousel .carousel-item img {
+        height: 500%;
+    }
+}
+
+
+
+@media(max-width: 768px){
+    
+}
+
+@media(max-width: 576px){
+    .carousel {
+        .carousel-caption {
+            bottom: 44%;
+        }
+        .carousel-item {
+        }
+    }
+
+    .carousel .carousel-caption {
+        left: 9%;
+    }
+
+    .carousel {
+        .carousel-item {
+            .luciane {
+                max-width: 285px;
+            }
+        }
+    }
+    
+}
+
+@media(max-width: 380px){
+    .carousel {
+        .carousel-item {
+            .luciane {
+                max-width: 220px;
+            }
+        }
+    }
+
+    .carousel .carousel-caption {
+        left: 0;
+    }
+
+    .carousel {
+        .carousel-caption {
+            right: 0;
+        }
+    }
+}

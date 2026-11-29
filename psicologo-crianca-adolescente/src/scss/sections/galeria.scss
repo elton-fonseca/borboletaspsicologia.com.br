@@ -1,0 +1,82 @@
+.galeria {
+    padding: $spacing-xl 0;
+    background-color: #f0f0f0;
+    color: $preto;
+
+    .titulo {
+        font-size: $txt-title-medium;
+    }
+
+    .titulo,
+    .subtitulo {
+        text-align: center;
+    }
+
+    .titulo {
+        color: $preto;
+        font-weight: 700;
+    }
+
+    .subtitulo {
+        color: $secundaria-lighten;
+        font-size: $txt-size-large;
+        margin-bottom: 2rem;
+        font-weight: 500;
+    }
+
+    hr {
+        color: $secundaria;
+        opacity: 1;
+    }
+
+    .galeria-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+        .galeria-item {
+            aspect-ratio: 1/1;
+            
+            width: 100%;
+            transition: 0.6s;
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+    }
+
+
+    .video-container {
+        video {
+            width: 100%;
+            max-width: 300px;
+            
+            aspect-ratio: 9/16;
+            margin: 3rem auto 0 auto;
+            display: block;
+        }
+        
+    }
+}
+
+@media (max-width: 768px) {
+    .galeria {
+        .titulo {
+            font-size: $txt-title-small;
+        }
+        .galeria-grid {
+            grid-template-columns: repeat(2, 1fr);
+            place-items: center;
+            .galeria-item {
+                max-width: 350px;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .galeria {
+        .galeria-grid {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+}

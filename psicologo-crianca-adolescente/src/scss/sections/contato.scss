@@ -1,0 +1,143 @@
+.contato {
+    background-image: url("https://lirp.cdn-website.com/20dc9c4e/dms3rep/multi/opt/banner-1920w.png");
+    background-size: cover;
+    background-position: 0 0;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    .titulo {
+        font-size: $txt-title-medium;
+    }
+
+    .mascara-bg {
+        background-color: #7fe4f860;
+        padding: $spacing-xl 0;
+        color: $secundaria;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    p {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    form {
+        max-width: 380px;
+        width: 100%;
+        margin-inline: auto;
+        background: rgba(6, 47, 72, 0.6);
+        color: $branco;
+        backdrop-filter: blur(10px);
+
+        padding: 30px;
+        border-radius: 7px;
+        display: grid;
+        grid-template-rows: auto;
+        gap: 1rem;
+        grid-template-areas:
+            "nome nome"
+            "email tel"
+            "assunto assunto"
+            "mensagem mensagem"
+            "enviar enviar";
+
+        .nome {
+            grid-area: nome;
+        }
+
+        .email {
+            grid-area: email;
+        }
+
+        .tel {
+            grid-area: tel;
+        }
+
+        .assunto {
+            grid-area: assunto;
+        }
+
+        .mensagem {
+            grid-area: mensagem;
+        }
+
+        .enviar {
+            grid-area: enviar;
+        }
+
+        .input-item {
+            display: flex;
+            flex-direction: column;
+            color: $branco;
+
+            label {
+                color: #fff;
+                font-style: italic;
+            }
+            
+
+            input,
+            textarea {
+                border: 0;
+                border-bottom: solid 1px $branco;
+                width: 100%;
+                background-color: inherit;
+                color: $branco;
+                resize: none;
+
+                &:focus {
+                    outline: none;
+                }
+            }
+        }
+
+        button {
+            all: unset;
+            padding: $spacing-small;
+            color: $preto;
+            background-color: $principal;
+            cursor: pointer;
+            transition: 0.6s;
+            text-align: center;
+            border-radius: $border-radius;
+            &:hover {
+                transform: scale(1.03);
+            }
+        }
+    }
+}
+
+@media(max-width: 992px) {
+    .contato{
+        background-position: -150px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .contato {
+        background-position: -215px 0;
+
+        .titulo {
+            font-size: $txt-title-small;
+        }
+
+        form {
+            grid-template-areas:
+                "nome nome"
+                "email email"
+                "tel tel"
+                "assunto assunto"
+                "mensagem mensagem"
+                "enviar enviar";
+        }
+    }
+}
+
+@media(max-width: 576px) {
+    .contato{
+        background-position: -550px 0;
+    }
+}

@@ -1,0 +1,53 @@
+.banner {
+    background: $gradiente-card-secundaria;
+    color: $branco;
+    padding: $spacing-xl 0;
+    text-align: center;
+    font-size: $txt-size-small;
+
+    p {
+        font-weight: 100;
+    }
+
+    cite {
+        font-style: normal;
+        font-size: $txt-size-medium;
+    }
+}
+
+.itens-oferecidos {
+    ul {
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        list-style: none;
+        font-size: 1rem;
+        margin-top: 2rem;
+    }
+
+    a,li {
+        padding: 15px;
+        color: $branco;
+        text-decoration: none;
+        text-shadow: .5px .5px 1px black;
+        text-align: justify;
+    }
+
+    li {
+        h4 {
+            font-size: 1.2rem;
+            height: 65px;
+            text-align: left;
+        }
+    }
+}
+
+@media(max-width: 768px) {
+    .itens-oferecidos {
+
+        ul {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+    }
+}

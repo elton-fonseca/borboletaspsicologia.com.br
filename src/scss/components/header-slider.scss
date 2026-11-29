@@ -1,0 +1,63 @@
+.main {
+    position: absolute;
+    top: 0;
+    z-index: 0;
+    width: 100%;
+}
+
+.carousel {
+    .carousel-caption {
+        bottom: 50%;
+        transform: translateY(50%);
+        left: 09%;
+    }
+
+    .carousel-item {
+        max-height: 90vh;
+        img {
+            object-fit: cover;
+            height: 100%;
+        }
+        .urso {
+            color: $branco;
+        }
+    }
+}
+
+
+@media(max-width: 992px){
+    .carousel {
+        .carousel-item {
+            height: 80vh;
+        }
+    }
+}
+
+@media(max-width: 768px){
+    .carousel {
+        .carousel-item {
+            img {
+                filter: brightness(.3);
+            }
+        }
+    }
+}
+
+@media(max-width: 576px){
+    .carousel {
+        .carousel-caption {
+            bottom: 44%;
+        }
+        .carousel-item {
+            height: 70vh;
+        }
+    }
+}
+
+@media(max-width: 380px){
+    .carousel {
+        .carousel-caption {
+            right: 0;
+        }
+    }
+}

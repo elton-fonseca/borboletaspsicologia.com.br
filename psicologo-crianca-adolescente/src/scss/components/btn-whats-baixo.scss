@@ -1,0 +1,16 @@
+.whats-baixa {
+    border-radius: 50%;
+    background-color: $whatsApp;
+    padding: $spacing-medium;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    box-shadow: 2px 2px 15px $preto;
+    color: $branco;
+    z-index: 9999999;
+    transition: 0.6s;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}

@@ -1,0 +1,36 @@
+.faqs {
+    padding: $spacing-xl 0;
+
+    .titulo {
+        color: $secundaria;
+        text-align: center;
+        margin-bottom: $spacing-large;
+        font-size: $txt-title-medium;
+    }
+
+    .accordion-button:not(.collapsed) {
+        color: $secundaria;
+        background-color: $principal-lighten;
+        box-shadow: 0 0 0 0.25rem $principal-lighten;
+    }
+
+    .accordion-button {
+        color: $secundaria;
+        &:focus {
+            box-shadow: 0 0 0 0.25rem $principal-lighten;
+        }
+    }
+}
+
+@media(max-width: 768px) {
+    .faqs {
+        .titulo {
+            font-size: $txt-title-small;
+        }
+    }
+}
+
+.accordion-collapse {
+    overflow: hidden;
+    transition: height 0.3s ease-in-out;
+  }

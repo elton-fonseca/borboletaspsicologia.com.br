@@ -1,0 +1,83 @@
+.inicio {
+    display: grid;
+    align-items: center;
+    text-shadow: 1px 1px 4px #2d2d2dab;
+    h1 {
+        font-size: 2.5rem;
+        font-weight: 200;
+        margin-bottom: 0;
+        text-align: left;
+    }
+
+    .tag {
+        margin-top: 10px;
+        font-size: 1.2rem;
+        text-align: left;
+    }
+
+    .nome {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-size: 2rem;
+        .barra {
+            height: 140px;
+            border-right: 4px solid $principal;
+        }
+
+        p {
+            margin: 0;
+            font-weight: 100;
+            text-align: left;
+        }
+    }
+
+    .whats {
+        margin-top: 1rem;
+        width: 150px;
+        justify-content: center;
+    }
+}
+
+.responsive-text {
+    display: block;
+}
+
+@media (max-width: 1300px) {
+    .inicio {
+       h1 {
+        font-size: 2rem;
+       }
+
+       p {
+        font-size: 1.5rem;
+       }
+    }
+}
+
+@media (max-width: 992px) {
+    .inicio {
+        .whats {
+            display: none;
+        }
+    }
+}
+
+
+@media (max-width: 768px) {
+    .responsive-text {
+        display: inline;
+    }
+
+    .inicio {
+        h1 {
+            font-size: 1.5rem;
+        }
+    }
+}
+
+@media (max-width: 384px) {
+    .navbar-brand img {
+        width: 130px;
+    }
+}

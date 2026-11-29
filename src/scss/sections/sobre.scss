@@ -1,0 +1,99 @@
+.sobre {
+    padding-bottom: $spacing-xl;
+    .sobre-bloco {
+        background-color: $branco;
+        padding: $spacing-xl;
+        border-radius: $border-radius;
+        color: $secundaria-darken;
+        display: flex;
+        align-items: center;
+        gap: 4rem;
+        box-shadow: 4px 4px 24px #0000008a;
+        position: relative;
+        z-index: 1000;
+
+        .tag {
+            font-size: $txt-size-xl;
+            font-weight: 300;
+            margin: 0;
+        }
+
+        h2 {
+            color: $principal;
+            font-size: $txt-title-medium;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        img {
+            width: 40%;
+            height: auto;
+            border-radius: $border-radius;
+            box-shadow: 6px 6px 0px $secundaria;
+        }
+
+        .sobre-descricao {
+            display: flex;
+            gap: 2rem;
+
+            .barra {
+                height: 550px;
+                width: 1px;
+                border-left: 4px solid $principal;
+            }
+
+            .desc-title {
+                color: $secundaria;
+                font-size: $txt-size-medium;
+            }
+
+            p {
+                font-size: $txt-size-medium;
+            }
+        }
+        .whats {
+            margin-top: $spacing-medium;
+            max-width: 200px;
+            justify-content: center;
+            padding: $spacing-small $spacing-large;
+            font-size: $txt-size-medium;
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .sobre {
+        .sobre-bloco {
+            flex-direction: column;
+            align-items: center;
+            padding: $spacing-large $spacing-small;
+            .sobre-descricao {
+                .barra {
+                    display: none;
+                }
+            }
+            .whats {
+                margin-inline: auto;
+            }
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .sobre {
+        .sobre-bloco {
+            gap: 2rem;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .sobre {
+        margin-top: 7rem;
+        .sobre-bloco {
+            img {
+                width: 80%;
+            }
+        }
+    }
+}
